@@ -8,9 +8,11 @@ This is a generic browser agent, not a site-specific bot.
 
 ## Demo
 
-Demo video and repository links are provided in the submission message.
+See [`demos/hh_demo.md`](demos/hh_demo.md) for a walkthrough of the interactive job-search scenario, manual login flow, safety gate confirmation, and generated report artifacts.
 
 ## Quick start
+
+Windows (PowerShell):
 
 ```powershell
 python -m venv .venv
@@ -18,6 +20,16 @@ python -m venv .venv
 pip install -r requirements.txt
 python -m playwright install chromium
 copy .env.example .env
+```
+
+Linux / macOS:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python -m playwright install chromium
+cp .env.example .env
 ```
 
 ## Browser/runtime requirements
@@ -283,3 +295,7 @@ Inspect the MCP server over stdio:
 ```powershell
 npx -y @modelcontextprotocol/inspector python -m agent.mcp_server
 ```
+
+## License
+
+Released under the [MIT License](LICENSE).
